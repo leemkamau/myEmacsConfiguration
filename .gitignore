@@ -1,0 +1,21 @@
+
+# Installed Emacs packages
+/elpa/
+/eln-cache/
+
+# Temporary files
+/auto-save-list/
+/backups/
+/autosave/
+*.elc
+*~
+.#*
+
+# Generated state
+/recentf
+/recentf.eld
+/bookmarks
+
+# Personal generated settings
+/custom.el
+

@@ -1,0 +1,14 @@
+;;our main emacs configuration file -> responsible for loading our configuration modules  -*- lexical-binding: t; -*-
+
+
+(add-to-list 'load-path ;;contains directories to our Lisp files
+             (expand-file-name "lisp" user-emacs-directory))
+
+;;load our lisp modules
+(require 'packages) ;;package managment -> loads the emacs package managment system
+(require 'ui) ;;appearance of the editor
+(require 'completion) ;;controls how we search,navigate and autocomplete in emacs
+(require 'projects) ;;project managment -> project detection and navigation
+(require 'programming-tools) ;;tools used in the development enviroment
+(require 'git) ;;git functions
+(require 'nixos-managment.el) ;;nixos managment inside emacs
