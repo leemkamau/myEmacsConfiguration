@@ -15,12 +15,12 @@
     python-ts-mode) . eglot-ensure)
   :config
   (setq eglot-autoshutdown t) ;;stop when not needed
-  (setq eglot-extended-to-xref t)) ;;show docs
+  ;;(setq eglot-extended-to-xref t)) ;;show docs
 
 ;;nixmode -> additional support for nix programming
 (use-package nix-mode
   :ensure t
-  :mode "\\.nix\\"
+  :mode "\\.nix\\'"
   :hook(nix-mode . eglot-ensure))
 
 ;;lua mode -> additional support for lua
@@ -33,7 +33,7 @@
   :ensure t
   :bind
   (("C-h f" . helpful-callable)
-   ("C-h v" . helful-variable)
+   ("C-h v" . helpful-variable)
    ("C-h k" . helpful-key)))
 
 (provide 'programming-tools)

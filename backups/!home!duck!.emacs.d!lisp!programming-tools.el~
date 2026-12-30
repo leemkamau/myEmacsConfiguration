@@ -17,6 +17,11 @@
   (setq eglot-autoshutdown t) ;;stop when not needed
   (setq eglot-extended-to-xref t)) ;;show docs
 
+;;nixmode -> additional support for nix programming
+(use-package nix-mode
+  :ensure t
+  :mode "\\.nix\\"
+  :hook(nix-mode . eglot-ensure))
 
 ;;lua mode -> additional support for lua
 (use-package lua-mode

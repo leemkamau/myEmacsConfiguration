@@ -1,4 +1,4 @@
-;;controls how we search,navigate and autocomplete in emacs
+;;controls how we search,navigate and autocomplete in emacs  -*- lexical-binding: t; -*-
 
 ;;consult -> provides enhanced searching and navigation commands
 (use-package consult

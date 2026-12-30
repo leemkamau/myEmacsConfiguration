@@ -39,7 +39,7 @@
   :custom
   (completion-styles '(orderless basic))
   (completion-category-overrides
-   '((file(styles basic partial-completion))))
+   '((file (styles basic partial-completion))))
   )
 
 ;;marginalia -> adds useful annotations i.e fileinformation and metadata

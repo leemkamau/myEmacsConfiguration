@@ -103,7 +103,11 @@
      htop
      fastfetch
      git
+     gh
+     openssh
      #lsp tools -> for integration with my emacs
+     nixd
+     nixfmt
      rust-analyzer
      clang-tools
      gopls

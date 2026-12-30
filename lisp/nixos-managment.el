@@ -9,15 +9,17 @@
 (setq auto-save-default t) ;;automatic saves
 
 ;;function opens an interctive terminal inside Emacs and rebuilds nixos
-(defun my/nixos-rebuild-switch()
-  "Open a terminal and run nixos-rebuild switch"
-  (interactive)
-  (let ((buffer
-         (term "run/current-system/sw/bin/bash")))
-    (with-current-buffer buffer ;;switch to the terminal buffer
-      (term-send-raw-string ;;send command to the terminal
+(defun my/nixos-rebuild-switch ()
+ "Run nixos-rebuild-switch on an interactive terminal."
+ (interactive)
+ (let ((buffer (make-term "nixos-rebuild"
+                           "/run/current-system/sw/bin/bash")))
+       (pop-to-buffer buffer) ;;display the terminal buffer
+       (with-current-buffer buffer
+       (term-char-mode)
+       (term-send-raw-string
        "sudo nixos-rebuild switch\n"))))
-
+  
 ;;keybind to nixos-rebuild switch in emacs
 (global-set-key
  (kbd "C-c n r")
